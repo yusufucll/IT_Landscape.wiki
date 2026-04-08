@@ -8,7 +8,7 @@
 
 ---
 
-## 🧠 Inleiding tot Docker
+## 🧠 Inleiding tot Docker <a name="inleiding-tot-docker"></a>
 
 Docker is een tool die gebruikt wordt om applicaties te draaien in **containers**.  
 Een container is een lichte en snelle manier om software te starten.
@@ -52,7 +52,7 @@ Vandaag wordt Docker gebruikt in:
 
 ---
 
-## ⚙️ Installatie-instructies
+## ⚙️ Installatie-instructies <a name="installatie-instructies"></a>
 
 Hier leg ik stap voor stap uit hoe ik Docker heb geïnstalleerd.
 
@@ -101,7 +101,7 @@ docker run hello-world
 
 ---
 
-## 💻 Basiscommandos
+## 💻 Basiscommandos  <a name="basiscommandos"></a>
 
 ### docker run
 
@@ -173,7 +173,7 @@ docker exec -it <container_id> bash
 
 ---
 
-## 📦 Dockerfile
+## 📦 Dockerfile <a name="dockerfile"></a>
 
 ### Wat is een Dockerfile?
 
@@ -183,7 +183,7 @@ Een Dockerfile is een bestand met instructies om een Docker image te maken.
 
 ---
 
-## 🔗 Docker Compose
+## 🔗 Docker Compose <a name="docker-compose"></a>
 
 ### Wat is Docker Compose?
 
